@@ -36,9 +36,11 @@ Protocol Pack还提供了工具（见Resource Converter）将excel映射为xml�
 python generator.py -s F:\Test -d F:\Test -l cpp -m TestMacro
 #+END_EXAMPLE
 可以生成如下文件：
-* Person.h (消息对象Person的头文件)
-* Person.cpp (消息对象Person的实现文件)
-* TestMacro.h (宏定义文件)
+#+BEGIN_EXAMPLE
+Person.h (消息对象Person的头文件)
+Person.cpp (消息对象Person的实现文件)
+TestMacro.h (宏定义文件)
+#+END_EXAMPLE
 
 将这些文件添加到工程中，使用Person对象及其函数：
 1. 申明对象：
