@@ -24,9 +24,9 @@ Protocol Pack还提供了工具（见Resource Converter）将excel映射为xml�
 
 <field-config version="1">
   <struct name="Person"	desc="Person Object">
-    <field name="ID"   type="uint"   version="1" default="0" tag="1" desc="ID" />
-    <field name="Name" type="string" version="1" count="20"  tag="2" desc="Name" />
-    <field name="Email"type="string" version="1" count="30"  tag="3" desc="Email" />
+    <field name="ID"   type="uint"   default="0" tag="1" desc="ID" />
+    <field name="Name" type="string" count="20"  tag="2" desc="Name" />
+    <field name="Email"type="string" count="30"  tag="3" desc="Email" />
   </struct>
 </field-config>
 #+END_EXAMPLE
