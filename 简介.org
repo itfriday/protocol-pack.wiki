@@ -46,5 +46,8 @@ TestMacro.h (宏定义文件)
 1. 申明对象：
 #+BEGIN_EXAMPLE
 Person oPerson;
-oPerson.construct();
+oPerson.construct();  // 申明对象后必须调用这个函数对对象进行初始化
 #+END_EXAMPLE
+2. 将对象编码成网络字节序
+MByteArray baBuf;
+oPerson.encode(baBuf, 1);
