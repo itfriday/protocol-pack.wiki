@@ -43,12 +43,12 @@ TestMacro.h (宏定义文件)
 #+END_EXAMPLE
 
 将这些文件添加到工程中，使用Person对象及其函数：
-1. 申明对象：
+. 申明对象：
 #+BEGIN_EXAMPLE
 Person oPerson;
 oPerson.construct();  // 申明对象后必须调用这个函数对对象进行初始化
 #+END_EXAMPLE
-2. 将对象编码成网络字节序
+. 将对象编码成网络字节序
 #+BEGIN_EXAMPLE
 MByteArray baBuf;
 oPerson.encode(baBuf, 1);
