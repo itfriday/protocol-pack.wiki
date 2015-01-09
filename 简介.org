@@ -1,22 +1,22 @@
-### 简介
+*** 简介
 Protocol Pack类似Google Protocol Buffer(以下简称GPB)，可以用于网络协议的编码解码。不过它比GPB更容易理解，生成的代码更简单，更容易使用。
 
 本文档主要是给读者一个简单的介绍，以便开发者可以快速了解Protocol Pack是什么？它提供了哪些功能？可以为开发者带来什么？
-### 为什么要开发Protocol Pack？
+*** 为什么要开发Protocol Pack？
 第一次研究GPB时，觉得它生成的代码复杂，理解起来很难，也不方便使用，且它不支持C语言，而我们的很多服务器代码，特别是很多游戏服务器代码，都采用C语言开发。因此就想开发一款和GPB类似的代码库，吸取其优点，而在使用方面尽量简单，并提供C语言的支持，这样就诞生了Protocol Pack。
 
-### Protocol Pack功能介绍
+*** Protocol Pack功能介绍
 Protocol Pack提供对消息对象的编码解码功能，它可以将消息对象编码成网络字节序(Big Endian)，也可以将网络字节序解码成消息对象。Protocol采用TTLV（Tag-Type-(Length)-Value）的编码方式，可保证新旧版本协议的兼容性，它不光支持新版本协议兼容旧版本协议，还支持旧版协议兼容新版协议，当然这需要遵循一定的规则，后面会有文章专门介绍协议的兼容性。
 
 Protocol Pack支持将消息对象导出成xml，也可以从xml文件中导入消息对象，这个特性可以用来读写xml配置文件（见XmlLoader）。
 
 Protocol Pack还提供了工具（见Resource Converter）将excel映射为xml文件，在一些开发团队，比如游戏开发团队中，因为编写xml格式的配置文件的门槛较高也容易出错，很多游戏策划采用excel编写配置文件，再用工具将excel文件映射为xml文件。这个工具可以为他们提供帮助。
 
-### 如何使用Protocol Pack？
-使用Protocol Pack仅需三步：<br>
-1. 定义一个xml格式的消息对象文件<br>
-2. 使用生成工具generator.py将消息对象文件转换为源代码（C、C++等）<br>
-3. 将源代码添加到工程中，编译使用<br>
+*** 如何使用Protocol Pack？
+使用Protocol Pack仅需三步：
+1. 定义一个xml格式的消息对象文件
+1. 使用生成工具generator.py将消息对象文件转换为源代码（C、C++等）
+1. 将源代码添加到工程中，编译使用
 
 以下是一个xml消息对象的例子：
 <pre>
