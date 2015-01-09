@@ -49,5 +49,7 @@ Person oPerson;
 oPerson.construct();  // 申明对象后必须调用这个函数对对象进行初始化
 #+END_EXAMPLE
 2. 将对象编码成网络字节序
+#+BEGIN_EXAMPLE
 MByteArray baBuf;
 oPerson.encode(baBuf, 1);
+#+END_EXAMPLE
