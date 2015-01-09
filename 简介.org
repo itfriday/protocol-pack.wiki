@@ -18,7 +18,7 @@ Protocol Pack还提供了工具（见Resource Converter）将excel映射为xml�
 1. 使用生成工具generator.py将消息对象文件转换为源代码（C、C++等）
 1. 将源代码添加到工程中，编译使用
 
-以下是一个xml消息对象的例子：
+以下是一个xml消息对象的例子，这个例子中定义了一个名为Person的结构体，它包含了ID、Name、Email这3个字段：
 #+BEGIN_EXAMPLE
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 
@@ -30,4 +30,19 @@ Protocol Pack还提供了工具（见Resource Converter）将excel映射为xml�
   </struct>
 </field-config>
 #+END_EXAMPLE
-*** 
+
+将它保存在文件Test.xml中，放在目录/data/home/test下，运行如下命令转换为C++代码：
+#+BEGIN_EXAMPLE
+python generator.py -s F:\Test -d F:\Test -l cpp -m TestMacro
+#+END_EXAMPLE
+可以生成如下文件：
+* Person.h (消息对象Person的头文件)
+* Person.cpp (消息对象Person的实现文件)
+* TestMacro.h (宏定义文件)
+
+将这些文件添加到工程中，使用Person对象及其函数：
+1. 申明对象：
+#+BEGIN_EXAMPLE
+Person oPerson;
+oPerson.construct();
+#+END_EXAMPLE
